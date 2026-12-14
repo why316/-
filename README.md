@@ -1,29 +1,12 @@
 # -<!DOCTYPE html>
 <html lang="zh-TW">
 <head>
-    <!DOCTYPE html>
-<html lang="zh-Hant">
-<head>
-  <meta charset="UTF-8">
-  <title>我的網站</title>
-
-  <!-- 1. Google Analytics 4 (GA4) 追蹤碼 -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-你的GA評估ID"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-你的GA評估ID');
-  </script>
-
-  <!-- 2. Microsoft Clarity (MC) 追蹤碼 -->
-  <script type="text/javascript">
-    (function(c,l,a,r,i,t,y){
-        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
-        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
-        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
-    })(window, document, "clarity", "script", "你的MC專案ID");
-  </script>
+   <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-NCXWZ9T7"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
 </head>
 <body>
   <!-- 網頁內容 -->
