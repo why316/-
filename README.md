@@ -1,7 +1,7 @@
 # -<!DOCTYPE html>
 <html lang="zh-TW">
 <head>
-   <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-NCXWZ9T7"></script>
+   <script async src="https://www.googletagmanager.com/gtm.js?id=G-5LMT0MYJQ0"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
